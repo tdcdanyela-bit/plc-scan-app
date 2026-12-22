@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>PLC SCAN — DJH</title>
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#0369A1" />
+  <link rel="apple-touch-icon" href="icon-512.png" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; overflow: hidden; background-color: #0B192C; }
+    iframe { width: 100%; height: 100%; border: none; display: block; }
+  </style>
+</head>
+<body>
+  <iframe id="app-frame" allow="camera; microphone; clipboard-read; clipboard-write" allowfullscreen></iframe>
+
+  <script>
+    const subdominio = "plc-scanner-nbskgpjsrvynwcww9nnns8";
+    document.getElementById("app-frame").src = "https://" + subdominio + ".streamlit.app/?embed=true";
+
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js');
+    }
+  </script>
+</body>
+</html>

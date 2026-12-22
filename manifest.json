@@ -1,0 +1,18 @@
+{
+  "name": "PLC SCAN — DJH",
+  "short_name": "PLC SCAN",
+  "description": "Sistema Inteligente de Identificación, Pinout y Documentación de PLCs Industriales",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0B192C",
+  "theme_color": "#0369A1",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
